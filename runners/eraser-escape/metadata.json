@@ -1,0 +1,19 @@
+{
+  "author": "Lens Monk (FrankIndie)",
+  "displayName": {
+    "en": "Eraser Escape",
+    "de": "Flucht vor dem Radierer",
+    "es": "Huida de la goma",
+    "fr": "Fuite devant la gomme",
+    "ja": "消しゴムから逃げろ",
+    "ko": "지우개를 피해 달리기",
+    "ru": "Побег от ластика",
+    "vi": "Chạy trốn cục tẩy",
+    "zh-Hans": "火柴人逃离橡皮擦",
+    "zh-Hant": "火柴人逃離橡皮擦"
+  },
+  "type": "monochrome",
+  "tags": [
+    "human"
+  ]
+}
