@@ -1,0 +1,19 @@
+{
+  "author": "Lens Monk (FrankIndie)",
+  "displayName": {
+    "en": "Ice Cream Sun Escape",
+    "de": "Eis auf der Flucht vor der Sonne",
+    "es": "Helado que huye del sol",
+    "fr": "Glace en fuite devant le soleil",
+    "ja": "太陽から逃げるアイス",
+    "ko": "햇빛을 피해 달리는 아이스크림",
+    "ru": "Мороженое убегает от солнца",
+    "vi": "Kem chạy trốn mặt trời",
+    "zh-Hans": "冰淇淋逃离太阳",
+    "zh-Hant": "冰淇淋逃離太陽"
+  },
+  "type": "monochrome",
+  "tags": [
+    "fantasy"
+  ]
+}
