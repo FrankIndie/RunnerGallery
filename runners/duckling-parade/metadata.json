@@ -1,0 +1,19 @@
+{
+  "author": "Lens Monk (FrankIndie)",
+  "displayName": {
+    "en": "Duckling Parade",
+    "de": "Entenkükenparade",
+    "es": "Desfile de patitos",
+    "fr": "Défilé des canetons",
+    "ja": "カルガモの行列",
+    "ko": "새끼 오리 행진",
+    "ru": "Парад утят",
+    "vi": "Đàn vịt con diễu hành",
+    "zh-Hans": "小鸭子追妈妈",
+    "zh-Hant": "小鴨子追媽媽"
+  },
+  "type": "monochrome",
+  "tags": [
+    "animal"
+  ]
+}
