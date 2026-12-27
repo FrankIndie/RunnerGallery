@@ -1,0 +1,19 @@
+{
+  "author": "Lens Monk (FrankIndie)",
+  "displayName": {
+    "en": "Squirrel Pine Cone Roll",
+    "de": "Eichhörnchen auf Zapfenjagd",
+    "es": "Ardilla tras la piña",
+    "fr": "Écureuil et pomme de pin",
+    "ja": "松ぼっくりを追うリス",
+    "ko": "솔방울을 쫓는 다람쥐",
+    "ru": "Белка гонится за шишкой",
+    "vi": "Sóc đuổi quả thông",
+    "zh-Hans": "松鼠追松果",
+    "zh-Hant": "松鼠追松果"
+  },
+  "type": "monochrome",
+  "tags": [
+    "animal"
+  ]
+}
