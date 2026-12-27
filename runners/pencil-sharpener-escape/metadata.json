@@ -1,0 +1,19 @@
+{
+  "author": "Lens Monk (FrankIndie)",
+  "displayName": {
+    "en": "Pencil Sharpener Escape",
+    "de": "Flucht vor dem Spitzer",
+    "es": "Huida del sacapuntas",
+    "fr": "Fuite devant le taille-crayon",
+    "ja": "鉛筆削りから逃げる鉛筆",
+    "ko": "연필깎이를 피해 달리는 연필",
+    "ru": "Карандаш убегает от точилки",
+    "vi": "Bút chì chạy trốn gọt bút",
+    "zh-Hans": "铅笔逃离削笔刀",
+    "zh-Hant": "鉛筆逃離削筆刀"
+  },
+  "type": "monochrome",
+  "tags": [
+    "fantasy"
+  ]
+}
