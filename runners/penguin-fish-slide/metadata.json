@@ -1,0 +1,19 @@
+{
+  "author": "Lens Monk (FrankIndie)",
+  "displayName": {
+    "en": "Penguin Fish Slide",
+    "de": "Pinguin auf Fischjagd",
+    "es": "Pingüino tras el pez",
+    "fr": "Pingouin et poisson",
+    "ja": "魚を追うペンギン",
+    "ko": "물고기를 쫓는 펭귄",
+    "ru": "Пингвин гонится за рыбкой",
+    "vi": "Chim cánh cụt đuổi cá",
+    "zh-Hans": "企鹅追鱼",
+    "zh-Hant": "企鵝追魚"
+  },
+  "type": "monochrome",
+  "tags": [
+    "animal"
+  ]
+}
