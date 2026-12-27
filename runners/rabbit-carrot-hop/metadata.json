@@ -1,0 +1,19 @@
+{
+  "author": "Lens Monk (FrankIndie)",
+  "displayName": {
+    "en": "Rabbit Carrot Hop",
+    "de": "Kaninchen auf Möhrenjagd",
+    "es": "Conejo tras la zanahoria",
+    "fr": "Lapin et carotte",
+    "ja": "ニンジンを追うウサギ",
+    "ko": "당근을 쫓는 토끼",
+    "ru": "Кролик гонится за морковкой",
+    "vi": "Thỏ đuổi cà rốt",
+    "zh-Hans": "兔子追胡萝卜",
+    "zh-Hant": "兔子追胡蘿蔔"
+  },
+  "type": "monochrome",
+  "tags": [
+    "animal"
+  ]
+}
