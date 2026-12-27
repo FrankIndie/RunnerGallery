@@ -1,0 +1,20 @@
+{
+  "author": "Lens Monk (FrankIndie)",
+  "displayName": {
+    "en": "Corgi Sausage Chase",
+    "de": "Corgi auf Würstchenjagd",
+    "es": "Corgi tras la salchicha",
+    "fr": "Corgi et saucisse",
+    "ja": "ソーセージを追うコーギー",
+    "ko": "소시지를 쫓는 코기",
+    "ru": "Корги гонится за сосиской",
+    "vi": "Corgi đuổi xúc xích",
+    "zh-Hans": "柯基追香肠",
+    "zh-Hant": "柯基追香腸"
+  },
+  "type": "monochrome",
+  "tags": [
+    "animal",
+    "dog"
+  ]
+}
