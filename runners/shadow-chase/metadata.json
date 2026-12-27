@@ -1,0 +1,19 @@
+{
+  "author": "Lens Monk (FrankIndie)",
+  "displayName": {
+    "en": "Shadow Chase",
+    "de": "Schattenjagd",
+    "es": "La sombra persigue",
+    "fr": "Poursuite de l’ombre",
+    "ja": "影の追いかけっこ",
+    "ko": "그림자의 추격",
+    "ru": "Погоня тени",
+    "vi": "Cái bóng đuổi theo",
+    "zh-Hans": "影子追主人",
+    "zh-Hant": "影子追主人"
+  },
+  "type": "monochrome",
+  "tags": [
+    "human"
+  ]
+}
